@@ -1,0 +1,5 @@
+<Project>
+  <PropertyGroup>
+    <SftDateDLLDir Condition="'$(SftDateDLLDir)' == ''">$(MSBuildProgramFiles32)\Softelvdm\SftDate DLL 2.0</SftDateDLLDir>
+  </PropertyGroup>
+</Project>

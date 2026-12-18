@@ -1,0 +1,13 @@
+bin/
+obj/
+.vs/
+*.user
+*.suo
+Win32/
+x64/
+Debug/
+Release/
+ipch/
+*.aps
+*.VC.db
+*.VC.opendb

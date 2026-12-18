@@ -1,0 +1,21 @@
+// SftDate/DLL 2.0 - EventViewer sample
+#include <windows.h>
+#include <commctrl.h>
+#include "resource.h"
+
+IDI_APP                 ICON                    "Res\\app.ico"
+
+IDD_MAIN DIALOGEX 0, 0, 590, 380
+STYLE DS_SETFONT | DS_MODALFRAME | WS_POPUP | WS_CAPTION | WS_SYSMENU | WS_MINIMIZEBOX
+CAPTION "SftDate/DLL - Event Viewer"
+FONT 8, "MS Shell Dlg", 0, 0, 0x1
+BEGIN
+    LTEXT           "&Appointment (weekdays only):",IDC_STATIC,7,12,118,8
+    CONTROL         "",IDC_APPOINTMENT,"SftDateControl20",WS_TABSTOP,127,8,160,14
+    LTEXT           "&Due date (type +7, -3 or a date):",IDC_STATIC,7,32,118,8
+    CONTROL         "",IDC_DUEDATE,"SftDateControl20",WS_TABSTOP,127,28,160,14
+    PUSHBUTTON      "&Clear Events",IDC_CLEAR,7,54,60,14
+    LTEXT           "Ca&lendar:",IDC_STATIC,305,12,40,8
+    CONTROL         "",IDC_CALENDAR,"SftCalendarControl20",WS_TABSTOP,348,8,180,130
+    CONTROL         "",IDC_EVENTS,"SysListView32",LVS_REPORT | LVS_SINGLESEL | LVS_SHOWSELALWAYS | LVS_NOSORTHEADER | WS_BORDER | WS_TABSTOP,7,146,576,227
+END

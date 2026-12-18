@@ -1,0 +1,155 @@
+// Microsoft Visual C++ generated resource script.
+//
+#include "resource.h"
+
+#define APSTUDIO_READONLY_SYMBOLS
+/////////////////////////////////////////////////////////////////////////////
+//
+// Generated from the TEXTINCLUDE 2 resource.
+//
+#include "afxres.h"
+
+/////////////////////////////////////////////////////////////////////////////
+#undef APSTUDIO_READONLY_SYMBOLS
+
+/////////////////////////////////////////////////////////////////////////////
+// English (United States) resources
+
+#if !defined(AFX_RESOURCE_DLL) || defined(AFX_TARG_ENU)
+LANGUAGE LANG_ENGLISH, SUBLANG_ENGLISH_US
+#pragma code_page(1252)
+
+#ifdef APSTUDIO_INVOKED
+/////////////////////////////////////////////////////////////////////////////
+//
+// TEXTINCLUDE
+//
+
+1 TEXTINCLUDE
+BEGIN
+    "resource.h\0"
+END
+
+2 TEXTINCLUDE
+BEGIN
+    "#include ""afxres.h""\r\n"
+    "\0"
+END
+
+3 TEXTINCLUDE
+BEGIN
+    "#include ""afxres.rc""  \t// Standard components\r\n"
+    "\0"
+END
+
+#endif    // APSTUDIO_INVOKED
+
+
+/////////////////////////////////////////////////////////////////////////////
+//
+// Icon
+//
+
+IDR_MAINFRAME           ICON                    "Res\\app.ico"
+
+/////////////////////////////////////////////////////////////////////////////
+//
+// Dialog
+//
+
+IDD_MAIN DIALOGEX 0, 0, 557, 366
+STYLE DS_SETFONT | DS_MODALFRAME | WS_POPUP | WS_CAPTION | WS_SYSMENU | WS_MINIMIZEBOX
+CAPTION "SftDate/DLL - Demo Sample"
+FONT 8, "MS Shell Dlg", 0, 0, 0x1
+BEGIN
+    GROUPBOX        "SftDate fields",IDC_GROUP_FIELDS,7,7,236,196
+    LTEXT           "&Date:",IDC_STATIC,14,24,64,8
+    CONTROL         "",IDC_DATE,"SftDateControl20",WS_TABSTOP,80,20,156,14
+    LTEXT           "&Long date:",IDC_STATIC,14,42,64,8
+    CONTROL         "",IDC_LONGDATE,"SftDateControl20",WS_TABSTOP,80,38,156,14
+    LTEXT           "&Time (list):",IDC_STATIC,14,60,64,8
+    CONTROL         "",IDC_TIMELIST,"SftDateControl20",WS_TABSTOP,80,56,156,14
+    LTEXT           "Time (&clock):",IDC_STATIC,14,78,64,8
+    CONTROL         "",IDC_TIMECLOCK,"SftDateControl20",WS_TABSTOP,80,74,156,14
+    LTEXT           "Date &and time:",IDC_STATIC,14,96,64,8
+    CONTROL         "",IDC_DATETIME,"SftDateControl20",WS_TABSTOP,80,92,156,14
+    LTEXT           "&Range:",IDC_STATIC,14,114,64,8
+    CONTROL         "",IDC_RANGE,"SftDateControl20",WS_TABSTOP,80,110,156,14
+    LTEXT           "&Optional date:",IDC_STATIC,14,132,64,8
+    CONTROL         "",IDC_OPTIONAL,"SftDateControl20",WS_TABSTOP,80,128,156,14
+    LTEXT           "&Empty allowed:",IDC_STATIC,14,150,64,8
+    CONTROL         "",IDC_EMPTY,"SftDateControl20",WS_TABSTOP,80,146,156,14
+    LTEXT           "&Free-form:",IDC_STATIC,14,168,64,8
+    CONTROL         "",IDC_FREEFORM,"SftDateControl20",WS_TABSTOP,80,164,156,14
+    LTEXT           "Custo&m format:",IDC_STATIC,14,186,64,8
+    CONTROL         "",IDC_CUSTOM,"SftDateControl20",WS_TABSTOP,80,182,156,14
+    LTEXT           "",IDC_HELPTEXT,7,209,236,72
+
+    GROUPBOX        "Options",IDC_GROUP_OPTIONS,250,7,300,205
+    LTEXT           "C&ulture:",IDC_STATIC,258,22,70,8
+    COMBOBOX        IDC_CULTURE,330,20,90,120,CBS_DROPDOWNLIST | WS_VSCROLL | WS_TABSTOP
+    LTEXT           "Dar&k mode:",IDC_STATIC,258,38,70,8
+    COMBOBOX        IDC_DARKMODE,330,36,90,120,CBS_DROPDOWNLIST | WS_VSCROLL | WS_TABSTOP
+    LTEXT           "&High contrast:",IDC_STATIC,258,54,70,8
+    COMBOBOX        IDC_HIGHCONTRAST,330,52,90,120,CBS_DROPDOWNLIST | WS_VSCROLL | WS_TABSTOP
+    LTEXT           "&Buttons:",IDC_STATIC,258,70,70,8
+    COMBOBOX        IDC_BUTTONS,330,68,90,120,CBS_DROPDOWNLIST | WS_VSCROLL | WS_TABSTOP
+    LTEXT           "Border:",IDC_STATIC,258,86,70,8
+    COMBOBOX        IDC_BORDER,330,84,90,120,CBS_DROPDOWNLIST | WS_VSCROLL | WS_TABSTOP
+    LTEXT           "Dropdown al&ignment:",IDC_STATIC,258,102,70,8
+    COMBOBOX        IDC_ALIGNMENT,330,100,90,120,CBS_DROPDOWNLIST | WS_VSCROLL | WS_TABSTOP
+    LTEXT           "Months acro&ss:",IDC_STATIC,258,118,70,8
+    COMBOBOX        IDC_ACROSS,330,116,90,120,CBS_DROPDOWNLIST | WS_VSCROLL | WS_TABSTOP
+    LTEXT           "Months do&wn:",IDC_STATIC,258,134,70,8
+    COMBOBOX        IDC_DOWN,330,132,90,120,CBS_DROPDOWNLIST | WS_VSCROLL | WS_TABSTOP
+    LTEXT           "Week &numbers:",IDC_STATIC,258,150,70,8
+    COMBOBOX        IDC_WEEKNUMBERS,330,148,90,120,CBS_DROPDOWNLIST | WS_VSCROLL | WS_TABSTOP
+    LTEXT           "First da&y of week:",IDC_STATIC,258,166,70,8
+    COMBOBOX        IDC_FIRSTDAY,330,164,90,120,CBS_DROPDOWNLIST | WS_VSCROLL | WS_TABSTOP
+    LTEXT           "&Views:",IDC_STATIC,258,182,70,8
+    COMBOBOX        IDC_VIEWS,330,180,90,120,CBS_DROPDOWNLIST | WS_VSCROLL | WS_TABSTOP
+    CONTROL         "Days of other months",IDC_TRAILING,"Button",BS_AUTOCHECKBOX | WS_TABSTOP,428,20,118,10
+    CONTROL         "Today button",IDC_TODAYBUTTON,"Button",BS_AUTOCHECKBOX | WS_TABSTOP,428,34,118,10
+    CONTROL         "Highlight today",IDC_HIGHLIGHTTODAY,"Button",BS_AUTOCHECKBOX | WS_TABSTOP,428,48,118,10
+    CONTROL         "Clear button in calendars",IDC_CLEARBUTTON,"Button",BS_AUTOCHECKBOX | WS_TABSTOP,428,62,118,10
+    CONTROL         "Holidays (s&pecial dates)",IDC_HOLIDAYS,"Button",BS_AUTOCHECKBOX | WS_TABSTOP,428,76,118,10
+    CONTROL         "Color weekends (notification)",IDC_WEEKENDS,"Button",BS_AUTOCHECKBOX | WS_TABSTOP,428,90,118,10
+    CONTROL         "Disable weekends",IDC_DISABLEWEEKENDS,"Button",BS_AUTOCHECKBOX | WS_TABSTOP,428,104,118,10
+    CONTROL         "Calendar selects a ran&ge",IDC_RANGESELECT,"Button",BS_AUTOCHECKBOX | WS_TABSTOP,428,118,118,10
+    CONTROL         "Limit to this year",IDC_THISYEAR,"Button",BS_AUTOCHECKBOX | WS_TABSTOP,428,132,118,10
+    CONTROL         "Open the dropdown on focus",IDC_DROPONFOCUS,"Button",BS_AUTOCHECKBOX | WS_TABSTOP,428,146,118,10
+    CONTROL         "Auto advance to the next part",IDC_AUTOADVANCE,"Button",BS_AUTOCHECKBOX | WS_TABSTOP,428,160,118,10
+    CONTROL         "Custom colors",IDC_COLORS,"Button",BS_AUTOCHECKBOX | WS_TABSTOP,428,174,118,10
+    CONTROL         "Use themes",IDC_THEMES,"Button",BS_AUTOCHECKBOX | WS_TABSTOP,428,188,118,10
+
+    GROUPBOX        "SftCalendar",IDC_GROUP_CALENDAR,250,217,300,120
+    CONTROL         "",IDC_CALENDAR,"SftCalendarControl20",WS_TABSTOP,257,229,280,100
+    LTEXT           "Selected:",IDC_SELECTION,257,332,286,10,SS_NOPREFIX
+
+    PUSHBUTTON      "Close",IDCANCEL,500,345,50,14
+END
+
+/////////////////////////////////////////////////////////////////////////////
+//
+// String Table
+//
+
+STRINGTABLE
+BEGIN
+    AFX_IDS_APP_TITLE       "SftDate/DLL DemoSample"
+END
+
+#endif    // English (United States) resources
+/////////////////////////////////////////////////////////////////////////////
+
+
+
+#ifndef APSTUDIO_INVOKED
+/////////////////////////////////////////////////////////////////////////////
+//
+// Generated from the TEXTINCLUDE 3 resource.
+//
+#include "afxres.rc"  	// Standard components
+
+/////////////////////////////////////////////////////////////////////////////
+#endif    // not APSTUDIO_INVOKED
